@@ -1,0 +1,9 @@
+
+{
+  "name": "SOBA ELITE+",
+  "description": "Plataforma de alta performance para atletas angolanos. Recordes, rankings oficiais Tchaco Sport e inteligência artificial para 2026.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
